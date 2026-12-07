@@ -30,6 +30,7 @@ func main() {
 //	PRTREE_AUTHOR=login  PRTREE_BRANCH=branch
 
 func run(args []string) error {
+	useRealGh()
 	if len(args) > 0 {
 		switch args[0] {
 		case "open":
